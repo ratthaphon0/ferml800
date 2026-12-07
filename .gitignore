@@ -1,0 +1,6 @@
+/data/
+/.ipynb_checkpoints/
+__pycache__/
+*.part
+/FER2013_Submission.zip
+/ferml800.ipynb
